@@ -1,0 +1,21 @@
+{
+  "name": "typed-document-node-bug-repro",
+  "version": "1.0.0",
+  "description": "Reproducible example of typed-document-node v6.1.0+ fragment namespacing bug",
+  "private": true,
+  "scripts": {
+    "codegen": "graphql-codegen --config codegen.yml",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@graphql-codegen/cli": "6.1.0",
+    "@graphql-codegen/fragment-matcher": "6.0.0",
+    "@graphql-codegen/import-types-preset": "3.0.1",
+    "@graphql-codegen/typed-document-node": "6.1.3",
+    "@graphql-codegen/typescript": "5.0.5",
+    "@graphql-codegen/typescript-operations": "5.0.5",
+    "@graphql-typed-document-node/core": "3.2.0",
+    "graphql": "16.12.0",
+    "typescript": "5.9.3"
+  }
+}

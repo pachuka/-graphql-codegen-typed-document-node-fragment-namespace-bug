@@ -1,0 +1,24 @@
+overwrite: true
+schema: schema.graphql
+documents: operations.graphql
+generates:
+  generated.ts:
+    preset: import-types
+    presetConfig:
+      typesPath: ./types
+    plugins:
+      - typescript
+      - typescript-operations
+      - typed-document-node
+    config:
+      scalars:
+        DateTime: Date
+      namingConvention:
+        typeNames: change-case#pascalCase
+        enumValues: change-case#upperCase
+  types.ts:
+    plugins:
+      - typescript
+    config:
+      scalars:
+        DateTime: Date

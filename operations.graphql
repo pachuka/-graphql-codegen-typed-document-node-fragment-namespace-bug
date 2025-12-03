@@ -1,0 +1,21 @@
+fragment UserProfileFragment on UserProfile {
+  id
+  bio
+  avatar
+}
+
+fragment UserFragment on User {
+  id
+  name
+  email
+  createdAt
+  profile {
+    ...UserProfileFragment
+  }
+}
+
+query GetUser($id: ID!) {
+  user(id: $id) {
+    ...UserFragment
+  }
+}

@@ -1,0 +1,19 @@
+scalar DateTime
+
+type Query {
+  user(id: ID!): User
+}
+
+type User {
+  id: ID!
+  name: String!
+  email: String!
+  createdAt: DateTime!
+  profile: UserProfile!
+}
+
+type UserProfile {
+  id: ID!
+  bio: String
+  avatar: String
+}
